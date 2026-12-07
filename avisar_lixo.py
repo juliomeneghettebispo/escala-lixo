@@ -25,14 +25,8 @@ SHEET_ID = "1txqXRtwt0FyH9gpHqSNLex2raO7Z6zjp4QZnRfr5f4o"
 GID_EMAILS = "618358573"
 
 GIDS_MESES = {
-    "Mai26": "PREENCHER",
-    "Jun26": "PREENCHER",
-    "Jul26": "PREENCHER",
-    "Ago26": "1416374903",
-    "Set26": "708121321",
-    "Out26": "309815557",
-    "Nov26": "1965158820",
     "Dez26": "1502367353",
+    "Jan27": "776464376",
 }
 
 SMTP_SERVIDOR = "smtp.gmail.com"
